@@ -1,152 +1,151 @@
 {
-  "generated_at": "2026-11-30T18:35:23+00:00",
+  "generated_at": "2026-11-23T21:42:19+00:00",
   "method": "Ensemble LightGBM + XGBoost et baseline Elo, calibration isotonique",
   "metrics": {
     "model": "LightGBM",
-    "accuracy": 0.6936,
-    "roc_auc": 0.766,
-    "log_loss": 0.5745,
-    "brier": 0.1962,
-    "n_test": 6556,
-    "elo_accuracy": 0.6838,
-    "elo_log_loss": 0.5883
+    "accuracy": 0.6916,
+    "roc_auc": 0.7655,
+    "log_loss": 0.5749,
+    "brier": 0.1965,
+    "n_test": 6742,
+    "elo_accuracy": 0.6832,
+    "elo_log_loss": 0.5893
   },
   "calibration": [
     {
-      "pred": 0.067,
-      "observed": 0.0703
+      "pred": 0.0677,
+      "observed": 0.0602
     },
     {
-      "pred": 0.1571,
-      "observed": 0.1598
+      "pred": 0.1586,
+      "observed": 0.153
     },
     {
-      "pred": 0.2508,
-      "observed": 0.2453
+      "pred": 0.2528,
+      "observed": 0.2524
     },
     {
-      "pred": 0.3499,
-      "observed": 0.3413
+      "pred": 0.3511,
+      "observed": 0.331
     },
     {
-      "pred": 0.4504,
-      "observed": 0.4421
+      "pred": 0.4509,
+      "observed": 0.4498
     },
     {
       "pred": 0.5429,
-      "observed": 0.5507
+      "observed": 0.548
     },
     {
-      "pred": 0.6485,
-      "observed": 0.632
+      "pred": 0.6492,
+      "observed": 0.6347
     },
     {
       "pred": 0.748,
-      "observed": 0.7814
+      "observed": 0.7789
     },
     {
-      "pred": 0.8469,
-      "observed": 0.8839
+      "pred": 0.8474,
+      "observed": 0.8877
     },
     {
-      "pred": 0.9223,
-      "observed": 0.9586
+      "pred": 0.9233,
+      "observed": 0.9532
     }
   ],
   "calibration_quality": {
-    "ece": 0.0153,
-    "mce": 0.037,
+    "ece": 0.0145,
+    "mce": 0.0403,
     "brier_reliability": 0.00038,
-    "brier_resolution": 0.05239
+    "brier_resolution": 0.05202
   },
   "feature_importance": [
     {
-      "feature": "glicko_diff",
-      "value": 0.3473
-    },
-    {
-      "feature": "glicko_rd_p1",
-      "value": 0.3193
-    },
-    {
       "feature": "glicko_win_prob_p1",
-      "value": 0.3071
+      "value": 0.315
+    },
+    {
+      "feature": "glicko_diff",
+      "value": 0.2946
     },
     {
       "feature": "glicko_rd_diff",
-      "value": 0.2811
+      "value": 0.2897
     },
     {
-      "feature": "glicko_rd_p2",
-      "value": 0.2322
-    },
-    {
-      "feature": "glicko_vol_p1",
-      "value": 0.1905
-    },
-    {
-      "feature": "rest_hours_p2",
-      "value": 0.1681
+      "feature": "glicko_rd_p1",
+      "value": 0.2789
     },
     {
       "feature": "elo_diff",
-      "value": 0.1657
+      "value": 0.214
+    },
+    {
+      "feature": "glicko_rd_p2",
+      "value": 0.2056
+    },
+    {
+      "feature": "glicko_vol_p1",
+      "value": 0.1936
+    },
+    {
+      "feature": "rest_hours_p2",
+      "value": 0.1698
+    },
+    {
+      "feature": "avg_sets_p2",
+      "value": 0.1608
     },
     {
       "feature": "form_p1",
-      "value": 0.1555
-    },
-    {
-      "feature": "glicko_vol_p2",
-      "value": 0.1538
+      "value": 0.146
     }
   ],
   "backtest": {
     "initial_bankroll": 1000.0,
     "curve": [
-      1013.33,
-      993.07,
-      973.21,
-      986.18,
-      966.46,
-      1000.29,
-      980.28,
-      995.96,
-      1014.07,
-      1026.55,
-      1059.92,
-      1038.72,
-      1061.57,
-      1040.34,
-      1054.21,
-      1033.13,
-      1046.9,
-      1099.25,
-      1077.26,
-      1055.72,
-      1076.83,
-      1130.67,
-      1147.12,
-      1166.24,
-      1142.91,
-      1161.2,
-      1180.55,
-      1156.93,
-      1188.75,
-      1221.44,
-      1236.46,
-      1252.95
+      980.0,
+      995.68,
+      1008.96,
+      988.78,
+      1023.38,
+      1039.76,
+      1058.66,
+      1093.07,
+      1071.21,
+      1049.78,
+      1072.88,
+      1051.42,
+      1065.44,
+      1044.13,
+      1023.25,
+      1036.89,
+      1016.16,
+      995.83,
+      1015.75,
+      1066.54,
+      1082.05,
+      1060.41,
+      1078.08,
+      1056.52,
+      1073.43,
+      1091.31,
+      1069.48,
+      1098.89,
+      1129.11,
+      1143.0,
+      1158.24
     ],
     "stats": {
-      "n_bets": 32,
-      "roi_pct": 25.3,
-      "win_rate_pct": 65.62,
-      "avg_odds": 2.083,
-      "avg_edge_pct": 29.21,
-      "sharpe_ratio": 1.927,
-      "max_drawdown_pct": -4.63,
-      "final_bankroll": 1252.95,
-      "profit_total": 252.95
+      "n_bets": 31,
+      "roi_pct": 15.82,
+      "win_rate_pct": 61.29,
+      "avg_odds": 2.072,
+      "avg_edge_pct": 28.58,
+      "sharpe_ratio": 1.283,
+      "max_drawdown_pct": -8.9,
+      "final_bankroll": 1158.24,
+      "profit_total": 158.24
     }
   },
   "betting_thresholds": null,

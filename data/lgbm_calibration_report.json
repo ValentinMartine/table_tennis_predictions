@@ -1,82 +1,82 @@
 {
-  "n_samples": 6556,
-  "base_rate": 0.5293,
-  "brier": 0.1962,
-  "ece": 0.0153,
-  "mce": 0.037,
+  "n_samples": 6742,
+  "base_rate": 0.5274,
+  "brier": 0.1965,
+  "ece": 0.0145,
+  "mce": 0.0403,
   "brier_reliability": 0.00038,
-  "brier_resolution": 0.05239,
-  "brier_uncertainty": 0.24914,
+  "brier_resolution": 0.05202,
+  "brier_uncertainty": 0.24925,
   "bins": [
     {
       "bin": 0,
-      "p_pred": 0.067,
-      "p_true": 0.0703,
-      "count": 128,
-      "gap": 0.0033
+      "p_pred": 0.0677,
+      "p_true": 0.0602,
+      "count": 133,
+      "gap": 0.0076
     },
     {
       "bin": 1,
-      "p_pred": 0.1571,
-      "p_true": 0.1598,
-      "count": 363,
-      "gap": 0.0027
+      "p_pred": 0.1586,
+      "p_true": 0.153,
+      "count": 353,
+      "gap": 0.0056
     },
     {
       "bin": 2,
-      "p_pred": 0.2508,
-      "p_true": 0.2453,
-      "count": 693,
-      "gap": 0.0055
+      "p_pred": 0.2528,
+      "p_true": 0.2524,
+      "count": 729,
+      "gap": 0.0004
     },
     {
       "bin": 3,
-      "p_pred": 0.3499,
-      "p_true": 0.3413,
-      "count": 832,
-      "gap": 0.0085
+      "p_pred": 0.3511,
+      "p_true": 0.331,
+      "count": 858,
+      "gap": 0.0201
     },
     {
       "bin": 4,
-      "p_pred": 0.4504,
-      "p_true": 0.4421,
-      "count": 889,
-      "gap": 0.0083
+      "p_pred": 0.4509,
+      "p_true": 0.4498,
+      "count": 936,
+      "gap": 0.0011
     },
     {
       "bin": 5,
       "p_pred": 0.5429,
-      "p_true": 0.5507,
-      "count": 1124,
-      "gap": 0.0079
+      "p_true": 0.548,
+      "count": 1157,
+      "gap": 0.0051
     },
     {
       "bin": 6,
-      "p_pred": 0.6485,
-      "p_true": 0.632,
-      "count": 913,
-      "gap": 0.0166
+      "p_pred": 0.6492,
+      "p_true": 0.6347,
+      "count": 950,
+      "gap": 0.0145
     },
     {
       "bin": 7,
       "p_pred": 0.748,
-      "p_true": 0.7814,
-      "count": 773,
-      "gap": 0.0334
+      "p_true": 0.7789,
+      "count": 796,
+      "gap": 0.0309
     },
     {
       "bin": 8,
-      "p_pred": 0.8469,
-      "p_true": 0.8839,
-      "count": 672,
-      "gap": 0.037
+      "p_pred": 0.8474,
+      "p_true": 0.8877,
+      "count": 659,
+      "gap": 0.0403
     },
     {
       "bin": 9,
-      "p_pred": 0.9223,
-      "p_true": 0.9586,
-      "count": 169,
-      "gap": 0.0362
+      "p_pred": 0.9233,
+      "p_true": 0.9532,
+      "count": 171,
+      "gap": 0.0299
     }
   ]
 }
