@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:18:15+00:00",
+  "generated_at": "2026-12-12T22:59:02+00:00",
   "method": "Ensemble LightGBM + XGBoost et baseline Elo, calibration isotonique",
   "metrics": {
     "model": "LightGBM",
@@ -104,5 +104,66 @@
   "backtest": null,
   "betting_thresholds": null,
   "walk_forward": null,
-  "upcoming": []
+  "upcoming": [
+    {
+      "date": "13/12 12:00",
+      "tournament": "WTT Finals Hong Kong 2026 Pres",
+      "p1": "CALDERANO Hugo",
+      "p2": "WANG Chuqin",
+      "p1_prob": 0.208,
+      "favorite": "WANG Chuqin",
+      "confidence": 0.792,
+      "edge": null,
+      "wtt_p1": 7,
+      "wtt_p2": 3,
+      "odds_p1": null,
+      "odds_p2": null,
+      "market_p1_prob": null
+    },
+    {
+      "date": "13/12 12:00",
+      "tournament": "WTT Finals Hong Kong 2026 Pres",
+      "p1": "MOREGARDH Truls",
+      "p2": "TOGAMI Shunsuke",
+      "p1_prob": 0.492,
+      "favorite": "TOGAMI Shunsuke",
+      "confidence": 0.508,
+      "edge": null,
+      "wtt_p1": 6,
+      "wtt_p2": 12,
+      "odds_p1": null,
+      "odds_p2": null,
+      "market_p1_prob": null
+    },
+    {
+      "date": "13/12 12:00",
+      "tournament": "WTT Finals Hong Kong 2026 Pres",
+      "p1": "WANG Yidi",
+      "p2": "HARIMOTO Miwa",
+      "p1_prob": 0.364,
+      "favorite": "HARIMOTO Miwa",
+      "confidence": 0.636,
+      "edge": null,
+      "wtt_p1": 5,
+      "wtt_p2": null,
+      "odds_p1": null,
+      "odds_p2": null,
+      "market_p1_prob": null
+    },
+    {
+      "date": "13/12 12:00",
+      "tournament": "WTT Finals Hong Kong 2026 Pres",
+      "p1": "KUAI Man",
+      "p2": "SUN Yingsha",
+      "p1_prob": 0.642,
+      "favorite": "KUAI Man",
+      "confidence": 0.642,
+      "edge": null,
+      "wtt_p1": 4,
+      "wtt_p2": 2,
+      "odds_p1": null,
+      "odds_p2": null,
+      "market_p1_prob": null
+    }
+  ]
 }
