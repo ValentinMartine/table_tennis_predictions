@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:46:32+00:00",
+  "generated_at": "2026-12-16T02:52:14+00:00",
   "method": "Ensemble LightGBM + XGBoost et baseline Elo, calibration isotonique",
   "metrics": {
     "model": "LightGBM",
@@ -101,46 +101,7 @@
       "value": 0.1534
     }
   ],
-  "backtest": {
-    "initial_bankroll": 1000.0,
-    "curve": [
-      1013.33,
-      993.07,
-      1009.62,
-      1044.95,
-      1063.95,
-      1080.98,
-      1116.11,
-      1093.79,
-      1071.91,
-      1086.2,
-      1064.48,
-      1085.77,
-      1140.06,
-      1156.64,
-      1133.51,
-      1152.4,
-      1129.35,
-      1147.42,
-      1166.54,
-      1143.21,
-      1174.64,
-      1206.95,
-      1221.79,
-      1238.08
-    ],
-    "stats": {
-      "n_bets": 24,
-      "roi_pct": 23.81,
-      "win_rate_pct": 70.83,
-      "avg_odds": 2.064,
-      "avg_edge_pct": 29.19,
-      "sharpe_ratio": 2.161,
-      "max_drawdown_pct": -4.63,
-      "final_bankroll": 1238.08,
-      "profit_total": 238.08
-    }
-  },
+  "backtest": null,
   "betting_thresholds": null,
   "walk_forward": null,
   "upcoming": []
