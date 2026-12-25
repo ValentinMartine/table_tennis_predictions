@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:36:17+00:00",
+  "generated_at": "2026-12-25T21:34:33+00:00",
   "method": "Ensemble LightGBM + XGBoost et baseline Elo, calibration isotonique",
   "metrics": {
     "model": "LightGBM",
